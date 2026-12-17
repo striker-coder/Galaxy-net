@@ -1,0 +1,6 @@
+{
+  "name": "Void Network",
+  "description": "Stealth web proxy workspace with multi-tab browsing, curated web apps, built-in arcade games, and tab cloaking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
